@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E63BF4CC2F226CA700EC7963 /* YanGPULabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63BF4CB2F226CA700EC7963 /* YanGPULabApp.swift */; };
+		E63BF4CE2F226CA700EC7963 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63BF4CD2F226CA700EC7963 /* ContentView.swift */; };
+		E63BF4D02F226CA700EC7963 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E63BF4CF2F226CA700EC7963 /* Assets.xcassets */; };
 		E63BF4D82F226CB100EC7963 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E63BF4D72F226CB100EC7963 /* Metal.framework */; };
 		E63BF4E12F226D8000EC7963 /* MetalRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63BF4DE2F226D0C00EC7963 /* MetalRunner.swift */; };
 		E63BF4E22F226D8500EC7963 /* Kernels.metal in Sources */ = {isa = PBXBuildFile; fileRef = E63BF4DD2F226CE300EC7963 /* Kernels.metal */; };
@@ -14,18 +17,13 @@
 
 /* Begin PBXFileReference section */
 		E63BF4C82F226CA700EC7963 /* YanGPULab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YanGPULab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E63BF4CB2F226CA700EC7963 /* YanGPULabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YanGPULabApp.swift; sourceTree = "<group>"; };
+		E63BF4CD2F226CA700EC7963 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E63BF4CF2F226CA700EC7963 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E63BF4D72F226CB100EC7963 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
 		E63BF4DD2F226CE300EC7963 /* Kernels.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Kernels.metal; sourceTree = "<group>"; };
 		E63BF4DE2F226D0C00EC7963 /* MetalRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalRunner.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		E63BF4CA2F226CA700EC7963 /* YanGPULab */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = YanGPULab;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E63BF4C52F226CA700EC7963 /* Frameworks */ = {
@@ -46,7 +44,6 @@
 				E63BF4DB2F226CCB00EC7963 /* Experiments */,
 				E63BF4DA2F226CBF00EC7963 /* Runtime */,
 				E63BF4D92F226CBB00EC7963 /* Kernels */,
-				E63BF4CA2F226CA700EC7963 /* YanGPULab */,
 				E63BF4D62F226CB100EC7963 /* Frameworks */,
 				E63BF4C92F226CA700EC7963 /* Products */,
 			);
@@ -94,6 +91,9 @@
 		E63BF4DC2F226CD000EC7963 /* UI */ = {
 			isa = PBXGroup;
 			children = (
+				E63BF4CD2F226CA700EC7963 /* ContentView.swift */,
+				E63BF4CB2F226CA700EC7963 /* YanGPULabApp.swift */,
+				E63BF4CF2F226CA700EC7963 /* Assets.xcassets */,
 			);
 			path = UI;
 			sourceTree = "<group>";
@@ -112,9 +112,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				E63BF4CA2F226CA700EC7963 /* YanGPULab */,
 			);
 			name = YanGPULab;
 			packageProductDependencies = (
@@ -162,6 +159,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E63BF4D02F226CA700EC7963 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -173,7 +171,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				E63BF4E12F226D8000EC7963 /* MetalRunner.swift in Sources */,
+				E63BF4CE2F226CA700EC7963 /* ContentView.swift in Sources */,
 				E63BF4E22F226D8500EC7963 /* Kernels.metal in Sources */,
+				E63BF4CC2F226CA700EC7963 /* YanGPULabApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
